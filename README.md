@@ -28,7 +28,7 @@ Rather than limiting learning to theoretical concepts, I believe in understandin
 
 | Project | Description | Concepts |
 |---|---|---|
-| 🎓 **Student Management System** | A program for managing student-related records. | Structures, data management |
+| 🎓 **Student Management System** | A program for managing student-related records. | Structures, data management | 
 | 📚 **Mini Library Management System** | A basic application for managing library-related information. | Structures, arrays, menu-driven programming |
 
 ---
