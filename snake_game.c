@@ -58,6 +58,7 @@ int loadLastScore() {
 }
 
 
+
 int main(){
     int choice;
     printf("====================  Welcome to Snake game  ====================\n");
