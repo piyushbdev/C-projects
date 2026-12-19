@@ -33,7 +33,7 @@ Rather than limiting learning to theoretical concepts, I believe in understandin
 
 --- 
 
-### 🏦 Financial Applications
+### 🏦 Financial Applications 
 
 | Project | Description | Concepts |
 |---|---|---|
